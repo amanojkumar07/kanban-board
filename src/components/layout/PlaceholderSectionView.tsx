@@ -36,7 +36,7 @@ export function PlaceholderSectionView({
     },
     'my-tasks': {
       title: 'My Assigned Tasks',
-      description: 'Tasks currently assigned to Elena Rostova across the active board.',
+      description: 'Tasks currently assigned to Manoj Kumar across the active board.',
     },
     calendar: {
       title: 'Upcoming Deadlines',
@@ -96,7 +96,7 @@ export function PlaceholderSectionView({
       {section === 'my-tasks' && (
         <div className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 divide-y divide-slate-100 dark:divide-slate-800">
           {myTasks.length === 0 ? (
-            <p className="p-6 text-sm text-slate-500">No tasks assigned to Elena Rostova on this board.</p>
+            <p className="p-6 text-sm text-slate-500">No tasks assigned to Manoj Kumar on this board.</p>
           ) : (
             myTasks.map((t) => (
               <div key={t.id} className="p-4 flex items-center justify-between gap-3">

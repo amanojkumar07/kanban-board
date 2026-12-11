@@ -213,7 +213,7 @@ export const websiteRedesignTasks: Task[] = [
       'Configure strict Content-Security-Policy, HSTS, and Permissions-Policy headers prior to production DNS cutover.',
     columnId: 'backlog',
     priority: 'Critical',
-    assigneeId: 'usr-3',
+    assigneeId: 'usr-7',
     dueDate: '2026-12-27',
     labels: ['Security', 'DevOps'],
     commentCount: 4,

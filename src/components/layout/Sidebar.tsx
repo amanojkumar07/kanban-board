@@ -117,13 +117,13 @@ export function Sidebar({
         <div className="flex items-center gap-3 p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/70 dark:border-slate-800">
           <div
             aria-hidden="true"
-            className="flex items-center justify-center w-9 h-9 rounded-full bg-indigo-600 text-white text-xs font-semibold shrink-0"
+            className="flex items-center justify-center w-9 h-9 rounded-full bg-blue-600 text-white text-xs font-semibold shrink-0"
           >
-            ER
+            MK
           </div>
           <div className="min-w-0 flex-1">
             <p className="text-sm font-semibold text-slate-900 dark:text-slate-100 truncate">
-              Elena Rostova
+              Manoj Kumar
             </p>
             <p className="text-xs text-slate-500 dark:text-slate-400 truncate">
               Lead Product Designer

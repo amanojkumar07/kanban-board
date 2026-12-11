@@ -18,7 +18,7 @@ export interface HeaderProps {
 const SAMPLE_NOTIFICATIONS = [
   {
     id: 'n1',
-    text: 'Marcus Chen moved WEB-104 to In Progress',
+    text: 'Ram Sharma moved WEB-104 to In Progress',
     time: '12m ago',
   },
   {
@@ -28,7 +28,7 @@ const SAMPLE_NOTIFICATIONS = [
   },
   {
     id: 'n3',
-    text: 'Elena Rostova completed WEB-102',
+    text: 'Manoj Kumar completed WEB-102',
     time: '3h ago',
   },
 ];
@@ -159,11 +159,11 @@ export function Header({
 
         {/* User Avatar */}
         <div
-          title="Elena Rostova"
-          aria-label="Signed in as Elena Rostova"
-          className="hidden sm:flex items-center justify-center w-8 h-8 rounded-full bg-indigo-600 text-white text-xs font-semibold shrink-0"
+          title="Manoj Kumar"
+          aria-label="Signed in as Manoj Kumar"
+          className="hidden sm:flex items-center justify-center w-8 h-8 rounded-full bg-blue-600 text-white text-xs font-semibold shrink-0"
         >
-          ER
+          MK
         </div>
 
         {/* Add Task Button */}
