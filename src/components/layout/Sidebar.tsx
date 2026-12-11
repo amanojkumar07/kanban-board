@@ -47,21 +47,16 @@ export function Sidebar({
   onCloseMobile,
 }: SidebarProps) {
   const navContent = (
-    <div className="flex flex-col h-full bg-white dark:bg-slate-900 border-r border-slate-200 dark:border-slate-800 w-64 select-none">
+    <div className="flex flex-col h-full bg-white dark:bg-slate-900 border-r border-gray-200 dark:border-slate-800 w-60 select-none">
       {/* Brand Header */}
-      <div className="flex items-center justify-between h-16 px-5 border-b border-slate-100 dark:border-slate-800">
+      <div className="flex items-center justify-between h-14 px-4 border-b border-gray-200 dark:border-slate-800">
         <div className="flex items-center gap-2.5">
-          <div className="flex items-center justify-center w-8 h-8 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 text-white shadow-sm shadow-indigo-500/30">
+          <div className="flex items-center justify-center w-7 h-7 rounded-md bg-blue-600 text-white">
             <Kanban className="w-4 h-4" />
           </div>
-          <div>
-            <span className="text-base font-bold tracking-tight text-slate-900 dark:text-white">
-              TaskFlow
-            </span>
-            <span className="ml-1.5 text-[10px] font-semibold uppercase px-1.5 py-0.5 rounded bg-indigo-50 text-indigo-600 dark:bg-indigo-950 dark:text-indigo-300">
-              Pro
-            </span>
-          </div>
+          <span className="text-base font-semibold tracking-tight text-gray-900 dark:text-white">
+            TaskFlow
+          </span>
         </div>
         <button
           type="button"
@@ -89,18 +84,18 @@ export function Sidebar({
                 onCloseMobile();
               }}
               aria-current={isActive ? 'page' : undefined}
-              className={`w-full flex items-center justify-between px-3 py-2.5 rounded-xl text-sm font-medium transition-all duration-150 cursor-pointer ${
+              className={`w-full flex items-center justify-between px-3 py-2 rounded-lg text-sm font-medium transition-colors cursor-pointer ${
                 isActive
-                  ? 'bg-indigo-50 text-indigo-700 dark:bg-indigo-950/60 dark:text-indigo-300 shadow-2xs'
-                  : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-slate-800/70 dark:hover:text-slate-100'
+                  ? 'bg-blue-50 text-blue-700 dark:bg-indigo-950/60 dark:text-indigo-300'
+                  : 'text-gray-600 hover:bg-gray-100 hover:text-gray-900 dark:text-slate-400 dark:hover:bg-slate-800/70 dark:hover:text-slate-100'
               }`}
             >
-              <span className="flex items-center gap-3">
+              <span className="flex items-center gap-2.5">
                 <span
                   className={
                     isActive
-                      ? 'text-indigo-600 dark:text-indigo-400'
-                      : 'text-slate-400 dark:text-slate-500'
+                      ? 'text-blue-600 dark:text-indigo-400'
+                      : 'text-gray-400 dark:text-slate-500'
                   }
                 >
                   {item.icon}

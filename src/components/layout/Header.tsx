@@ -59,7 +59,7 @@ export function Header({
   }, [notifOpen]);
 
   return (
-    <header className="sticky top-0 z-30 h-16 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 px-4 sm:px-6 flex items-center justify-between gap-3">
+    <header className="sticky top-0 z-30 h-14 bg-white dark:bg-slate-900 border-b border-gray-200 dark:border-slate-800 px-4 sm:px-6 flex items-center justify-between gap-3">
       {/* Left: Mobile Menu + Breadcrumbs & Title */}
       <div className="flex items-center gap-3 min-w-0">
         <button
@@ -101,7 +101,7 @@ export function Header({
             onChange={(e) => onSearchChange(e.target.value)}
             placeholder="Search tasks, IDs, labels..."
             aria-label="Search tasks"
-            className="w-full h-9 pl-9 pr-3 rounded-lg text-sm bg-slate-100/80 dark:bg-slate-800/80 border border-transparent focus:border-indigo-500 focus:bg-white dark:focus:bg-slate-900 text-slate-900 dark:text-slate-100 placeholder:text-slate-400 transition-colors"
+            className="w-full h-9 pl-9 pr-3 rounded-lg text-sm bg-white dark:bg-slate-800/80 border border-gray-300 dark:border-slate-700 focus:border-blue-500 text-gray-900 dark:text-slate-100 placeholder:text-gray-400 transition-colors"
           />
         </div>
 

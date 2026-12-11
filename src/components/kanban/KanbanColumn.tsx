@@ -45,10 +45,10 @@ export function KanbanColumn({
       ref={setNodeRef}
       data-testid={`kanban-column-${column.id}`}
       aria-label={`${column.title} column, ${tasks.length} tasks`}
-      className={`flex flex-col w-76 sm:w-80 shrink-0 rounded-2xl border transition-colors duration-150 max-h-[calc(100vh-19rem)] min-h-[26rem] ${
+      className={`flex flex-col w-76 sm:w-80 shrink-0 rounded-xl border transition-colors duration-150 max-h-[calc(100vh-19rem)] min-h-[26rem] ${
         isOver
-          ? 'bg-indigo-50/70 dark:bg-indigo-950/30 border-indigo-400 dark:border-indigo-500 ring-2 ring-indigo-500/25'
-          : 'bg-slate-100/80 dark:bg-slate-900/70 border-slate-200/80 dark:border-slate-800'
+          ? 'bg-blue-50/70 dark:bg-indigo-950/30 border-blue-400 dark:border-indigo-500 ring-2 ring-blue-500/20'
+          : 'bg-gray-50 dark:bg-slate-900/70 border-gray-200 dark:border-slate-800'
       }`}
     >
       {/* Column Header */}

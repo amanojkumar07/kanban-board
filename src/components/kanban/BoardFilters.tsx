@@ -34,7 +34,7 @@ export function BoardFilters({
     <div
       role="region"
       aria-label="Board filters and sorting"
-      className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl px-3.5 py-2.5"
+      className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-white dark:bg-slate-900 border border-gray-200 dark:border-slate-800 rounded-xl px-3.5 py-2.5"
     >
       <div className="flex flex-wrap items-center gap-2.5 flex-1">
         {/* Inline search (visible on all screens, especially mobile where header search hides) */}

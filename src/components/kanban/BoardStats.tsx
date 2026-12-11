@@ -24,7 +24,7 @@ export function BoardStats({
   return (
     <section
       aria-label="Board summary and statistics"
-      className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-4 sm:p-5 shadow-2xs"
+      className="rounded-xl bg-white dark:bg-slate-900 border border-gray-200 dark:border-slate-800 p-4 sm:p-5"
     >
       <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
         {/* Board Title & Description */}
@@ -123,10 +123,10 @@ export function BoardStats({
             aria-valuemin={0}
             aria-valuemax={100}
             aria-label="Board completion progress"
-            className="h-2 w-full rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden"
+            className="h-2 w-full rounded-full bg-gray-100 dark:bg-slate-800 overflow-hidden"
           >
             <div
-              className="h-full rounded-full bg-gradient-to-r from-indigo-600 to-violet-500 transition-all duration-300"
+              className="h-full rounded-full bg-blue-600 transition-all duration-300"
               style={{ width: `${progressPercent}%` }}
             />
           </div>

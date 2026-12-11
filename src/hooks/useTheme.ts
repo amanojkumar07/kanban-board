@@ -11,9 +11,6 @@ function getInitialTheme(): Theme {
     if (stored === 'dark' || stored === 'light') {
       return stored;
     }
-    if (window.matchMedia?.('(prefers-color-scheme: dark)').matches) {
-      return 'dark';
-    }
   } catch {
     // Ignore storage errors in restricted environments
   }

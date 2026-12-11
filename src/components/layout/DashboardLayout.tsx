@@ -38,7 +38,7 @@ export function DashboardLayout({
   const [isMobileOpen, setIsMobileOpen] = useState(false);
 
   return (
-    <div className="min-h-screen flex bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100">
+    <div className="min-h-screen flex bg-white dark:bg-slate-950 text-gray-900 dark:text-slate-100">
       <Sidebar
         activeSection={activeSection}
         onSelectSection={onSelectSection}

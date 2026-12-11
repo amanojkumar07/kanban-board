@@ -75,12 +75,12 @@ export function TaskCard({
       style={isOverlay ? undefined : style}
       data-testid={`task-card-${task.id}`}
       aria-label={`Task ${task.id}: ${task.title}`}
-      className={`group relative rounded-xl bg-white dark:bg-slate-900 border transition-all duration-150 p-3.5 shadow-2xs ${
+      className={`group relative rounded-lg bg-white dark:bg-slate-900 border transition-all duration-150 p-3.5 ${
         isDragging
-          ? 'opacity-40 border-indigo-400 dark:border-indigo-500 ring-2 ring-indigo-500/30'
+          ? 'opacity-40 border-blue-400 dark:border-indigo-500 ring-2 ring-blue-500/25'
           : isOverlay
-            ? 'border-indigo-500 shadow-xl ring-2 ring-indigo-500/20 rotate-1 cursor-grabbing'
-            : 'border-slate-200/90 dark:border-slate-800 hover:border-indigo-300 dark:hover:border-indigo-700/80 hover:shadow-md'
+            ? 'border-blue-500 shadow-lg cursor-grabbing'
+            : 'border-gray-200 dark:border-slate-800 hover:border-gray-300 dark:hover:border-indigo-700/80 hover:shadow-sm'
       }`}
     >
       {/* Top Row: Drag handle + ID + Priority + Quick Actions */}
